@@ -1,1 +1,1 @@
-Welcome to the gongbu wiki!
+1. いろんなことを記録します😃
