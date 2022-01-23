@@ -23,4 +23,5 @@
 　　* トランザクションの開始、コミット、ロールバックは自動で行われる
 
 8. @Controller vs @RestController
-
+　　* @Controller；viewをリターン、returnするString　＝　templatesディレクトリのhtml画面
+　　* @RestController；RESTful ウェブサービスのコントローラー、json型のオブジェクトをリターンする
